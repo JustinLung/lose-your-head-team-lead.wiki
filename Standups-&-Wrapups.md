@@ -1,6 +1,7 @@
 Als tweedejaars, moeten wij een teamlead zijn voor de eerstejaars studenten. Hierbij heb ik een groepje uit Squad C begeleidt, voor het project Vini Mini. Vini Mini is een bedrijf, waarbij ze pinda's verkopen voor kinderen/babies die een pinda allergie hebben. Hierbij heb ik samen met mijn groepje een standup gehouden en daarbij ook design en code reviews gehouden. 
 
 ## Woensdag Standup - 28 september 2022
+Tijdens de standup hebben Shauri en ik besproken waar de studenten mee bezig waren. Hierbij kwamen we achter dat er een aantal studenten zijn die bezig waren met schetsen. Hierbij hebben de studenten van Vini Mini een user story gekozen en hierbij vervolgens wordt er geschetst. Er zijn wel een aantal studenten die hulp nodig hebben, om een user story te gaan kiezen. Shauri en ik gaan hierbij helpen.
 
 ## Vrijdag Wrapup - 30 september 2022
 
