@@ -3,6 +3,8 @@ Als tweedejaars, moeten wij een teamlead zijn voor de eerstejaars studenten. Hie
 ## Woensdag Standup - 28 september 2022
 Tijdens de standup hebben Shauri en ik besproken waar de studenten mee bezig waren. Hierbij kwamen we achter dat er een aantal studenten zijn die bezig waren met schetsen. Hierbij hebben de studenten van Vini Mini een user story gekozen en hierbij vervolgens wordt er geschetst. Er zijn wel een aantal studenten die hulp nodig hebben, om een user story te gaan kiezen. Shauri en ik gaan hierbij helpen. Op vrijdag gaan Shauri en ik issues inschieten bij studenten om feedback te geven op hun werk. 
 
+Vandaag hadden we ook met de hele groep van Vini Mini een gesprek gehouden over hun werk. Aangezien we met een grote groep waren, konden we niet zo goed met iedereen hun issues gaan bespreken. Hiervoor gaan wij voor de volgende keer het anders aanpakken, door de gehele groep in drieën te splitsen, zodat iedereen hun woord krijgt.
+
 ## Vrijdag Wrapup - 30 september 2022
 
 ## Maandag Standup - 3 oktober 2022
