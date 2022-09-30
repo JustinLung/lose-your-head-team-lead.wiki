@@ -6,6 +6,7 @@ Tijdens de standup hebben Shauri en ik besproken waar de studenten mee bezig war
 Vandaag hadden we ook met de hele groep van Vini Mini een gesprek gehouden over hun werk. Aangezien we met een grote groep waren, konden we niet zo goed met iedereen hun issues gaan bespreken. Hiervoor gaan wij voor de volgende keer het anders aanpakken, door de gehele groep in drieën te splitsen, zodat iedereen hun woord krijgt.
 
 ## Vrijdag Wrapup - 30 september 2022
+Bij de wrapup van vrijdag, heb ik aan een aantal studenten gevraagd hoe het ging. Hierbij kwam ik achter dat er een aantal studenten waren die wat problemen hadden met HTMl semantiek. Hierbij heb ik een aantal issues ingeschoten. Verder gaat het goed met de studenten en zijn er voor de rest geen vragen.
 
 ## Maandag Standup - 3 oktober 2022
 
