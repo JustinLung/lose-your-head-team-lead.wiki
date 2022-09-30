@@ -8,6 +8,8 @@ Vandaag hadden we ook met de hele groep van Vini Mini een gesprek gehouden over 
 ## Vrijdag Wrapup - 30 september 2022
 Bij de wrapup van vrijdag, heb ik aan een aantal studenten gevraagd hoe het ging. Hierbij kwam ik achter dat er een aantal studenten waren die wat problemen hadden met HTMl semantiek. Hierbij heb ik een aantal issues ingeschoten. Verder gaat het goed met de studenten en zijn er voor de rest geen vragen.
 
+![Issues](https://github.com/JustinLung/lose-your-head-team-lead/blob/main/docs/issues.png?raw=true)
+
 ## Maandag Standup - 3 oktober 2022
 
 ## Woensdag Standup - 5 oktober 2022
