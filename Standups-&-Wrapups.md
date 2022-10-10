@@ -20,6 +20,7 @@ Vandaag had ik weer een standup gehouden met een paar studenten. De stundenten w
 Vandaag had ik weer eens een wrapup gehouden. Ook heb ik vandaag bij een aantal studenten gevraagd hoe het ging deze week. Ze zijn weer eens hard aan de slag voor het project geweest. Hierbij heb ik vandaag dus ook wat code reviews gedaan bij de studenten. Denk hierbij dat ik bij een student van Squad C een issue heb ingeschoten over dat ze de .DS_Store file moest gaan verwijderen. Volgende week gaan we weer verder met de standups.
 
 ## Maandag Standup- 10 oktober 2022
+Tijdens de standup, ging ik weer langs bij de studenten. Hierbij vroeg ik weer eens hoe het gaat met deze studenten. Hierbij kwam ik erachter dat het gewoon prima gaat en niemand loopt ergens iets tegen aan. In de laatste week gaan ze hen website fine tunen en netjes maken.
 
 ## Woensdag Standup - 12 oktober 2022
 
