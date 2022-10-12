@@ -23,5 +23,6 @@ Vandaag had ik weer eens een wrapup gehouden. Ook heb ik vandaag bij een aantal 
 Tijdens de standup, ging ik weer langs bij de studenten. Hierbij vroeg ik weer eens hoe het gaat met deze studenten. Hierbij kwam ik erachter dat het gewoon prima gaat en niemand loopt ergens iets tegen aan. In de laatste week gaan ze hen website fine tunen en netjes maken.
 
 ## Woensdag Standup - 12 oktober 2022
+Het is natuurlijk de laatste week van het project. De eerstejaars zijn aan het de puntjes op de i aan het zetten. Ze zijn vooral nu bezig met documenteren en het gaat prima op dit moment. Verder was er een student die nog niet met git had gewerkt. Daarbij had ik hem ff ermee geholpen. Deze vrijdag gaan wij een wrapup doen met de studenten. 
 
 ## Vrijdag Wrapup- 14 oktober 2022
