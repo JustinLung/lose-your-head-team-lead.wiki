@@ -26,3 +26,4 @@ Tijdens de standup, ging ik weer langs bij de studenten. Hierbij vroeg ik weer e
 Het is natuurlijk de laatste week van het project. De eerstejaars zijn aan het de puntjes op de i aan het zetten. Ze zijn vooral nu bezig met documenteren en het gaat prima op dit moment. Verder was er een student die nog niet met git had gewerkt. Daarbij had ik hem ff ermee geholpen. Deze vrijdag gaan wij een wrapup doen met de studenten. 
 
 ## Vrijdag Wrapup- 14 oktober 2022
+In de wrapup hebben we met het groepje besproken welke user stories voldaan zijn en welke niet. Aangezien er nog veel feedback was ontvangen van de opdrachtgever, kon er nog geen enkele user story op done geplaatst worden.
